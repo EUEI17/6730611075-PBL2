@@ -34,4 +34,3 @@ streamlit run app.py
 1. อัปโหลดโฟลเดอร์นี้ทั้งหมดขึ้น GitHub repo (ต้องรวมโฟลเดอร์ artifacts/)
 2. เข้า https://share.streamlit.io → New app → เลือก repo/branch และ Main file path = `app.py`
 3. Advanced settings → เลือก Python 3.12 → Deploy
-4. นำลิงก์ที่ได้ส่งตามโจทย์
