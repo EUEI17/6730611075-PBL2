@@ -13,15 +13,19 @@ artifacts/        best_model.keras, scaler.joblib, scaler_params.json, config.js
 ```
 
 ## รันบนเครื่อง (VS Code)
-วิธีแรก
+วิธีติดตั้งวิธีแรก
 python -m venv .venv
 .venv\Scripts\activate          # Windows   (macOS/Linux: source .venv/bin/activate)
 pip install -r requirements.txt
 streamlit run app.py
 
-วิธีทีสอง (หากวิธีแรกไม่ได้)
+วิธีติดตั้งวิธีวิธีทีสอง (หากวิธีแรกไม่ได้)
 cd pm25_app
 python -m pip install -r requirements.txt
+streamlit run app.py
+
+วิธีรัน
+cd pm25_app
 streamlit run app.py
 
 ใช้ Python 3.10–3.13 · โมเดลเทรนด้วย TensorFlow 2.21 / Keras 3.15 (Keras 3 ขึ้นไปจึงจะโหลดไฟล์ .keras ได้)
