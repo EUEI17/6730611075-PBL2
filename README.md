@@ -1,7 +1,7 @@
 # PM2.5 Forecast Dashboard (Project 2: Sequential Learning)
 
 แอปพยากรณ์ PM2.5 ล่วงหน้า 6 ชั่วโมงจากข้อมูลย้อนหลัง 48 ชั่วโมง ด้วยโมเดล GRU (Keras/TensorFlow)
-ข้อมูล: Beijing PM2.5 (US Embassy) — Chen, S. (2015), UCI ML Repository, https://www.kaggle.com/datasets/djhavera/beijing-pm25-data-data-set
+ข้อมูล: Beijing PM2.5 (US Embassy) — Chen, S. (2015), https://www.kaggle.com/datasets/djhavera/beijing-pm25-data-data-set
 
 ## โครงสร้าง
 ```
