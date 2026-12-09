@@ -360,5 +360,5 @@ with tab4:
 - **What‑if:** แสดงความไวของโมเดล ไม่ใช่ความสัมพันธ์เชิงเหตุผล และค่านอกช่วงเทรนจะเชื่อถือไม่ได้
 - **ความเป็นส่วนตัว:** ข้อมูลที่ใช้เป็นข้อมูลสภาพอากาศ/มลพิษ ไม่มีข้อมูลส่วนบุคคล; ไฟล์ที่ผู้ใช้อัปโหลดถูกประมวลผลชั่วคราวในหน่วยความจำ ไม่ถูกบันทึก
 """)
-    st.caption("แหล่งที่มา: ข้อมูล — Chen, S. (2015), Beijing PM2.5, UCI ML Repository, doi:10.24432/C5JS49 · "
+    st.caption("แหล่งที่มา: ข้อมูล — Chen, S. (2015), Beijing PM2.5, UCI ML Repository, https://www.kaggle.com/datasets/djhavera/beijing-pm25-data-data-set · "
                "เครื่องมือ — Python, TensorFlow/Keras, Streamlit, Plotly, pandas, NumPy, scikit‑learn")
