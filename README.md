@@ -30,6 +30,8 @@ streamlit run app.py
 
 ใช้ Python 3.10–3.13 · โมเดลเทรนด้วย TensorFlow 2.21 / Keras 3.15 (Keras 3 ขึ้นไปจึงจะโหลดไฟล์ .keras ได้)
 
+ลิงค์เข้าใช้ Ai Application สาธารณะ https://6730611075-pbl2.streamlit.app/
+
 ## Deploy ให้มีลิงก์ (Streamlit Community Cloud)
 1. อัปโหลดโฟลเดอร์นี้ทั้งหมดขึ้น GitHub repo (ต้องรวมโฟลเดอร์ artifacts/)
 2. เข้า https://share.streamlit.io → New app → เลือก repo/branch และ Main file path = `app.py`
