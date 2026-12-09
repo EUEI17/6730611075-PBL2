@@ -1,0 +1,79 @@
+{
+  "best_model": "GRU_64u_1L_d0.2",
+  "model_type": "GRU",
+  "lookback": 48,
+  "horizon": 6,
+  "max_gap": 6,
+  "features": [
+    "pm2.5",
+    "DEWP",
+    "TEMP",
+    "PRES",
+    "Iws",
+    "Is",
+    "Ir",
+    "wd_NW",
+    "wd_NE",
+    "wd_SE",
+    "wd_cv",
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos"
+  ],
+  "num_cols": [
+    "pm2.5",
+    "DEWP",
+    "TEMP",
+    "PRES",
+    "Iws",
+    "Is",
+    "Ir"
+  ],
+  "wind_categories": [
+    "NW",
+    "NE",
+    "SE",
+    "cv"
+  ],
+  "target_idx": 0,
+  "pm_min": 0.0,
+  "pm_range": 994.0,
+  "splits": {
+    "train": [
+      "2010-01-01",
+      "2012-12-31 23:00"
+    ],
+    "val": [
+      "2013-01-01",
+      "2013-12-31 23:00"
+    ],
+    "test": [
+      "2014-01-01",
+      "2014-12-31 23:00"
+    ]
+  },
+  "test_metrics": {
+    "MAE": 34.57183411761799,
+    "RMSE": 53.17673110255921,
+    "MAPE(%)": 81.11923100709517,
+    "R2": 0.6783600215533585
+  },
+  "baseline_test_metrics": {
+    "Naive (last value)": {
+      "MAE": 38.63010908187442,
+      "RMSE": 61.26414772235932,
+      "MAPE(%)": 85.41147326134188,
+      "R2": 0.5730868392807322
+    },
+    "Moving Avg (6h)": {
+      "MAE": 43.773023287386444,
+      "RMSE": 67.36205148483121,
+      "MAPE(%)": 106.81820242568425,
+      "R2": 0.4838720706105544
+    }
+  },
+  "tensorflow_version": "2.21.0",
+  "keras_version": "3.15.1",
+  "dataset_citation": "Beijing PM2.5 Dataset. Kaggle. https://www.kaggle.com/datasets/djhavera/beijing-pm25-data-data-set"
+}
